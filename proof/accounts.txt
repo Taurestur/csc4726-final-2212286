@@ -3,8 +3,5 @@ sara286 : sara286 sales286
 omar286 : omar286 hr286
 zara286 : zara286 hr286
 drwx------ 2 root root     4096 Jan  1 23:17 /srv/backups
-drwxrws--- 2 root hr286    4096 Jan  1 23:17 /srv/hr286
-drwxrws--- 2 root sales286 4096 Jan  1 23:17 /srv/sales286
-drwx------ 2 root root     4096 Jan  1 23:17 /srv/backups
-drwxrws--- 2 root hr286    4096 Jan  1 23:17 /srv/hr286
-drwxrws--- 2 root sales286 4096 Jan  2 00:35 /srv/sales286
+drwxrws--- 2 root hr286    4096 Jan  2 00:58 /srv/hr286
+drwxrws--- 2 root sales286 4096 Jan  2 00:58 /srv/sales286
