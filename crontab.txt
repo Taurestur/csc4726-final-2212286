@@ -1,0 +1,2 @@
+30 2 * * * /home/fardeel/csc4726-final-2212286/backup.sh sales286
+30 2 * * * /home/fardeel/csc4726-final-2212286/backup.sh hr286
